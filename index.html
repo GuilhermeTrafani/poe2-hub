@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PoE 2 Hub — novidades, builds, farm e economia</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Menu: lateral no desktop, barra inferior no celular -->
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">⚔</span>PoE 2 Hub</div>
+    <nav id="tabs" aria-label="Seções">
+      <button class="on" data-t="r" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span class="lg">Resumo</span><span class="sm">Resumo</span></button>
+      <button data-t="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-6 4-11 14-14-1 10-6 14-12 14"/><path d="M5 19l-2 2M9 15l-3-1M9 15l1 3"/></svg><span class="lg">Lançamento 1.0</span><span class="sm">1.0</span></button>
+      <button data-t="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span class="lg">Builds</span><span class="sm">Builds</span></button>
+      <button data-t="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1.1-1.5 2.5-1.5s2.5.6 2.5 1.6c0 2.2-5 1.2-5 3.5 0 1 1.1 1.9 2.5 1.9s2.5-.5 2.5-1.5"/></svg><span class="lg">Farm e lucro</span><span class="sm">Farm</span></button>
+      <button data-t="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg><span class="lg">Economia</span><span class="sm">Preços</span></button>
+      <button data-t="s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9.5v3l3-1.5z"/><path d="M8 21h8"/></svg><span class="lg">Streamers</span><span class="sm">Streams</span></button>
+      <button data-t="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="lg">Fontes</span><span class="sm">Fontes</span></button>
+    </nav>
+  </aside>
+
+  <main>
+    <div class="statusbar">
+      <span>Liga Forbidden Rites, patch 0.5.5f</span>
+      <div class="statusbar-right">
+        <span class="pill" id="live-status">Verificando preços...</span>
+        <span class="pill" id="freshness"></span>
+        <button class="icon-btn" id="theme-toggle" type="button"></button>
+      </div>
+    </div>
+
+    <section id="tab-r" class="on">
+      <header class="page-head"><h1>Esta semana no PoE 2</h1><p>O essencial para se atualizar: contagem do 1.0, preços e o que saiu de novo.</p></header>
+      <div id="hero"></div>
+      <dl class="stats" id="summary-cards"></dl>
+      <h2>Novidades</h2>
+      <div id="news"></div>
+      <div class="warn" id="update-note" style="margin-top:24px"></div>
+    </section>
+
+    <section id="tab-x">
+      <header class="page-head"><h1>O que muda no 1.0</h1><p>Tudo o que foi anunciado para o lançamento completo, com data e plataformas.</p></header>
+      <div id="countdown"></div>
+      <div id="release-notice"></div>
+      <div id="release-list"></div>
+      <h2>Antes do lançamento</h2>
+      <div class="c"><ul id="checklist"></ul></div>
+    </section>
+
+    <section id="tab-b">
+      <header class="page-head"><h1>Builds</h1><p>Guias para começar a liga. Abra o guia para ver passivas, gems e equipamento.</p></header>
+      <div id="builds-notice"></div>
+      <div class="toolbar">
+        <input id="builds-search" type="search" placeholder="Buscar por nome ou classe" aria-label="Buscar build">
+        <div class="seg" id="builds-filter" role="group" aria-label="Filtrar builds">
+          <button class="on" data-b="all" aria-pressed="true">Todas</button>
+          <button data-b="cheap" aria-pressed="false">Baratas</button>
+          <button data-b="strong" aria-pressed="false">Mais fortes</button>
+        </div>
+      </div>
+      <div class="list" id="builds-list"></div>
+    </section>
+
+    <section id="tab-f">
+      <header class="page-head"><h1>Farm e lucro</h1><p>As estratégias mais citadas para ganhar moeda. Toque em uma para ver o passo a passo.</p></header>
+      <div id="farms-notice"></div>
+      <div id="farms-tips"></div>
+      <div class="toolbar">
+        <div class="seg" id="farms-filter" role="group" aria-label="Tipo de farm">
+          <button class="on" data-f="atlas" aria-pressed="true">No Atlas</button>
+          <button data-f="off" aria-pressed="false">Fora do Atlas</button>
+        </div>
+      </div>
+      <div class="list" id="farms-list"></div>
+      <div id="farms-extra" style="margin-top:24px"></div>
+    </section>
+
+    <section id="tab-e">
+      <header class="page-head"><h1>Preços e câmbio</h1><p>Quanto vale cada moeda hoje na Forbidden Rites, em Divine, Chaos e Exalted.</p></header>
+      <div id="eco-notice"></div>
+      <dl class="stats" id="eco-stats"></dl>
+      <h2>Conversor</h2>
+      <div class="c conv">
+        <input id="conv-amount" type="number" min="0" value="1" inputmode="decimal" aria-label="Quantidade">
+        <select id="conv-currency" aria-label="Moeda"></select>
+        <span class="m">equivale a</span>
+        <div id="conv-result"></div>
+      </div>
+      <h2>Divine em Exalted ao longo da liga</h2>
+      <div class="c"><div class="sc" id="eco-chart"></div><p class="m" id="eco-chart-note"></p></div>
+      <h2>Tabela de preços</h2>
+      <div class="toolbar"><input id="eco-search" type="search" placeholder="Buscar moeda" aria-label="Buscar moeda"></div>
+      <div class="c sc">
+        <table>
+          <thead><tr><th>Moeda</th><th class="n">Em Divine</th><th class="n">Em Chaos</th><th class="n">Em Exalted</th></tr></thead>
+          <tbody id="eco-rows"></tbody>
+        </table>
+      </div>
+      <div id="eco-links"></div>
+    </section>
+
+    <section id="tab-s">
+      <header class="page-head"><h1>Streamers</h1><p>Quem mais transmite PoE 2, com o canal brasileiro em destaque. Bom para ver builds e farms sendo jogados.</p></header>
+      <div id="streamers-notice"></div>
+      <div class="toolbar">
+        <div class="seg" id="streamers-filter" role="group" aria-label="Idioma do canal">
+          <button class="on" data-l="all" aria-pressed="true">Todos</button>
+          <button data-l="pt" aria-pressed="false">Português</button>
+          <button data-l="en" aria-pressed="false">Inglês</button>
+        </div>
+      </div>
+      <div class="list" id="streamers-list"></div>
+      <h2>Rankings atualizados</h2>
+      <div id="streamers-rankings"></div>
+    </section>
+
+    <section id="tab-l">
+      <header class="page-head"><h1>Fontes</h1><p>Onde conferir notas de patch, builds, preços e o anúncio do 1.0.</p></header>
+      <div id="links-list"></div>
+    </section>
+  </main>
+</div>
+
+<!-- Ordem importa: namespace, config, dados, utilitários, models, componentes, views, controllers, main -->
+<script src="js/app.js"></script>
+<script src="js/config.js"></script>
+<script src="js/data/summary.js"></script>
+<script src="js/data/release.js"></script>
+<script src="js/data/builds.js"></script>
+<script src="js/data/farms.js"></script>
+<script src="js/data/economy.js"></script>
+<script src="js/data/content.js"></script>
+<script src="js/data/streamers.js"></script>
+<script src="js/utils/dom.js"></script>
+<script src="js/utils/format.js"></script>
+<script src="js/models/DateModel.js"></script>
+<script src="js/models/SummaryModel.js"></script>
+<script src="js/models/ReleaseModel.js"></script>
+<script src="js/models/BuildsModel.js"></script>
+<script src="js/models/FarmsModel.js"></script>
+<script src="js/models/EconomyModel.js"></script>
+<script src="js/models/StreamersModel.js"></script>
+<script src="js/components/components.js"></script>
+<script src="js/views/HeaderView.js"></script>
+<script src="js/views/SummaryView.js"></script>
+<script src="js/views/ReleaseView.js"></script>
+<script src="js/views/BuildsView.js"></script>
+<script src="js/views/FarmsView.js"></script>
+<script src="js/views/ChartView.js"></script>
+<script src="js/views/EconomyView.js"></script>
+<script src="js/views/LinksView.js"></script>
+<script src="js/views/StreamersView.js"></script>
+<script src="js/controllers/TabsController.js"></script>
+<script src="js/controllers/ThemeController.js"></script>
+<script src="js/controllers/BuildsController.js"></script>
+<script src="js/controllers/FarmsController.js"></script>
+<script src="js/controllers/EconomyController.js"></script>
+<script src="js/controllers/StreamersController.js"></script>
+<script src="js/controllers/LiveController.js"></script>
+<script src="js/controllers/AppController.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

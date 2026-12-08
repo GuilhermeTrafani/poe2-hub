@@ -1,0 +1,52 @@
+/* LAYOUT: estrutura da página. Desktop: menu lateral. Celular: barra de abas embaixo. */
+
+.app { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; }
+
+.sidebar {
+  position: sticky; top: 0; height: 100vh;
+  display: flex; flex-direction: column; gap: var(--s5);
+  padding: var(--s5) var(--s4);
+  background: var(--surface); border-right: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; padding: 0 var(--s2); font: 600 1.2rem var(--font-display); }
+.brand-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; background: var(--accent); color: var(--on-accent); font-size: .85rem; }
+
+nav { display: flex; flex-direction: column; gap: 2px; }
+nav button {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 10px; border: 0; border-radius: var(--r-ctl);
+  background: none; color: var(--muted); font: 500 var(--t-sm) var(--font-ui);
+  text-align: left; cursor: pointer;
+}
+nav button svg { width: 18px; height: 18px; flex: none; }
+nav button:hover { background: var(--surface-2); color: var(--text); }
+nav button.on { background: var(--surface-2); color: var(--text); box-shadow: inset 3px 0 0 var(--accent); }
+nav .sm { display: none; }
+
+main { width: 100%; max-width: 980px; padding: var(--s5) clamp(16px, 4vw, 48px) 72px; }
+.statusbar { display: flex; justify-content: space-between; align-items: center; gap: var(--s3); margin-bottom: var(--s6); color: var(--muted); font-size: var(--t-sm); }
+.statusbar-right { display: flex; align-items: center; gap: var(--s2); }
+
+section { display: none; }
+section.on { display: block; }
+.page-head { margin-bottom: var(--s5); }
+.page-head h1 { font-size: var(--t-xl); }
+.page-head p { margin-top: 6px; max-width: 62ch; color: var(--muted); }
+h2 { margin: var(--s6) 0 var(--s3); font-size: var(--t-lg); }
+
+/* Celular: o menu vira barra inferior */
+@media (max-width: 899px) {
+  .app { display: block; }
+  .sidebar {
+    position: fixed; inset: auto 0 0 0; z-index: 20; height: auto; flex-direction: row;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+    border-right: 0; border-top: 1px solid var(--line);
+  }
+  .brand { display: none; }
+  nav { flex-direction: row; width: 100%; }
+  nav button { flex: 1; flex-direction: column; justify-content: center; gap: 2px; padding: 6px 2px; font-size: .68rem; text-align: center; }
+  nav button.on { background: none; color: var(--accent-ink); box-shadow: none; }
+  nav .lg { display: none; }
+  nav .sm { display: inline; }
+  main { padding-top: calc(var(--s4) + env(safe-area-inset-top, 0px)); padding-bottom: 96px; }
+}

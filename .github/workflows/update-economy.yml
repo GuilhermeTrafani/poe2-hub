@@ -1,0 +1,30 @@
+# Atualiza a economia de hora em hora (a fonte, poe.ninja, atualiza PoE 2 cerca de 1x por hora) e publica o commit.
+# Com o GitHub Pages ligado, a página busca data/economy.json a cada 5 minutos e se atualiza sozinha.
+name: Atualizar economia
+on:
+  schedule:
+    - cron: "7 * * * *"      # minuto 7 de toda hora (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:          # permite rodar manualmente pela aba Actions
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Buscar preços no poe.ninja
+        run: node tools/update-economy.js
+        env:
+          CONTACT: ${{ github.repository }}
+      - name: Salvar se mudou
+        run: |
+          if ! git diff --quiet js/data/economy.js data/economy.json; then
+            git config user.name "poe2-hub-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add js/data/economy.js data/economy.json
+            git commit -m "economia: atualização automática"
+            git push
+          fi

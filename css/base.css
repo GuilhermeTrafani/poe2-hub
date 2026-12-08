@@ -1,0 +1,57 @@
+/* BASE: tokens de design (cores, tipografia, espaçamento), reset e acessibilidade.
+   Para trocar a identidade do site, mexa só nos tokens deste arquivo. */
+
+:root {
+  /* Tipografia: títulos em serifa (livro de lore), interface em sans do sistema */
+  --font-ui: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --t-xs: .78rem; --t-sm: .875rem; --t-md: 1rem; --t-lg: 1.3rem; --t-xl: 1.85rem;
+
+  /* Espaçamento (escala de 4px) */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+
+  /* Cantos: controles menores, painéis maiores */
+  --r-ctl: 8px; --r-panel: 12px;
+
+  /* Tema claro */
+  color-scheme: light;
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --surface-2: #eceef2;
+  --line: #dde1e8;
+  --text: #161a22;
+  --muted: #5b6475;
+  --accent: #9a6a0f;       /* ouro de moeda: botões e destaques */
+  --accent-ink: #7a5208;   /* ouro para texto sobre o fundo */
+  --on-accent: #ffffff;
+  --good: #1b7a46; --warn: #a15c00; --bad: #b3341f;
+  --focus: #2b6cdf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d1015; --surface: #151a21; --surface-2: #1d232c; --line: #2a323d;
+    --text: #e8ebf0; --muted: #98a2b3;
+    --accent: #e2b457; --accent-ink: #e2b457; --on-accent: #1a1204;
+    --good: #5fc58a; --warn: #e2b457; --bad: #f0806a; --focus: #7fb0ff;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1015; --surface: #151a21; --surface-2: #1d232c; --line: #2a323d;
+  --text: #e8ebf0; --muted: #98a2b3;
+  --accent: #e2b457; --accent-ink: #e2b457; --on-accent: #1a1204;
+  --good: #5fc58a; --warn: #e2b457; --bad: #f0806a; --focus: #7fb0ff;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--text); font: 400 var(--t-md)/1.55 var(--font-ui); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; line-height: 1.2; letter-spacing: -.01em; }
+p, ul, ol { margin: 0; }
+ul, ol { padding-left: 1.2em; }
+li + li { margin-top: var(--s1); }
+a { color: var(--accent-ink); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
