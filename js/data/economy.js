@@ -1,69 +1,130 @@
-/* DADOS: economy (div = valor em Divine; trend.day = dias desde 05/09) */
+/* DADOS: economy (gerado por tools/update-economy.js; div = valor em Divine; trend.day = dias desde o início da liga) */
 App.data.economy = {
+  "meta": {
+    "league": "Standard",
+    "source": "poe.ninja",
+    "updatedAt": "2026-12-09T00:31:34.096Z"
+  },
   "currencies": [
     {
-      "name": "Mirror of Kalandra (dado de 05/10)",
-      "div": 5316
+      "name": "mirror",
+      "div": 11868
     },
     {
-      "name": "Perfect Exalted Orb",
-      "div": 3.04
+      "name": "hinekoras-lock",
+      "div": 6625
+    },
+    {
+      "name": "vaal-catalysing-infuser",
+      "div": 42.99
+    },
+    {
+      "name": "fracturing-orb",
+      "div": 22.72
+    },
+    {
+      "name": "kopecs-orb-of-sacrifice",
+      "div": 9.75
+    },
+    {
+      "name": "kamasas-orb-of-sacrifice",
+      "div": 5.38
+    },
+    {
+      "name": "orb-of-extraction",
+      "div": 5.11
+    },
+    {
+      "name": "crystallised-corruption",
+      "div": 4.45
+    },
+    {
+      "name": "vaal-blacksmiths-infuser",
+      "div": 4.06
+    },
+    {
+      "name": "architects-orb",
+      "div": 3.62
+    },
+    {
+      "name": "perfect-chaos-orb",
+      "div": 3.28
+    },
+    {
+      "name": "ancient-infuser",
+      "div": 3.15
+    },
+    {
+      "name": "vaal-armourers-infuser",
+      "div": 1.47
+    },
+    {
+      "name": "vaal-cultivation-orb",
+      "div": 1.44
+    },
+    {
+      "name": "core-destabiliser",
+      "div": 1.2
     },
     {
       "name": "Divine Orb",
       "div": 1
     },
     {
-      "name": "Perfect Jeweller's Orb",
-      "div": 0.437
+      "name": "cryptic-key",
+      "div": 1
     },
     {
-      "name": "Orb of Annulment",
-      "div": 0.368
+      "name": "perfect-jewellers-orb",
+      "div": 0.9769
     },
     {
-      "name": "Perfect Orb of Augmentation",
-      "div": 0.306
+      "name": "greater-chaos-orb",
+      "div": 0.8454
     },
     {
-      "name": "Greater Chaos Orb",
-      "div": 0.29
+      "name": "perfect-exalted-orb",
+      "div": 0.5025
+    },
+    {
+      "name": "perfect-regal-orb",
+      "div": 0.1809
     },
     {
       "name": "Chaos Orb",
-      "div": 0.097
+      "div": 0.1762
     },
     {
-      "name": "Greater Exalted Orb",
-      "div": 0.065
+      "name": "annul",
+      "div": 0.1632
     },
     {
-      "name": "Perfect Regal Orb",
-      "div": 0.06
+      "name": "perfect-orb-of-augmentation",
+      "div": 0.1548
     },
     {
-      "name": "Orb of Chance",
-      "div": 0.043
+      "name": "gcp",
+      "div": 0.1065
     },
     {
-      "name": "Greater Regal Orb",
-      "div": 0.04
+      "name": "chance",
+      "div": 0.05382
     },
     {
-      "name": "Vaal Orb",
-      "div": 0.017
+      "name": "greater-exalted-orb",
+      "div": 0.03882
     },
     {
-      "name": "Regal Orb",
-      "div": 0.013
+      "name": "bauble",
+      "div": 0.03095
     },
     {
-      "name": "Artificer's Orb",
-      "div": 0.00588
+      "name": "vaal",
+      "div": 0.02016
     },
     {
       "name": "Exalted Orb",
-      "div": 0.00183
+      "div": 0.0007761
     }
   ],
   "trend": [
@@ -96,6 +157,11 @@ App.data.economy = {
       "day": 73,
       "ex": 507,
       "label": "17/nov"
+    },
+    {
+      "day": 95,
+      "ex": 1288,
+      "label": "9/dez"
     }
   ]
 };
