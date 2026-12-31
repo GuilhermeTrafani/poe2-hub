@@ -2,20 +2,20 @@
   "meta": {
     "league": "Conquerors of Wraeclast",
     "source": "poe.ninja",
-    "updatedAt": "2026-12-30T23:41:27.226Z"
+    "updatedAt": "2026-12-31T00:59:03.196Z"
   },
   "currencies": [
     {
       "name": "mirror",
-      "div": 3783
+      "div": 3751
     },
     {
       "name": "hinekoras-lock",
-      "div": 793.2
+      "div": 797.2
     },
     {
       "name": "fracturing-orb",
-      "div": 3.76
+      "div": 3.77
     },
     {
       "name": "perfect-chaos-orb",
@@ -23,23 +23,23 @@
     },
     {
       "name": "orb-of-extraction",
-      "div": 2.64
+      "div": 2.69
     },
     {
       "name": "perfect-exalted-orb",
-      "div": 2.63
+      "div": 2.66
     },
     {
       "name": "architects-orb",
-      "div": 2.25
+      "div": 2.27
     },
     {
       "name": "vaal-catalysing-infuser",
-      "div": 2.21
+      "div": 2.22
     },
     {
       "name": "vaal-cultivation-orb",
-      "div": 1.37
+      "div": 1.36
     },
     {
       "name": "vaal-blacksmiths-infuser",
@@ -47,7 +47,7 @@
     },
     {
       "name": "core-destabiliser",
-      "div": 1.04
+      "div": 1.06
     },
     {
       "name": "Divine Orb",
@@ -55,83 +55,78 @@
     },
     {
       "name": "annul",
-      "div": 0.4308
+      "div": 0.4344
     },
     {
       "name": "crystallised-corruption",
-      "div": 0.4158
+      "div": 0.4223
     },
     {
       "name": "perfect-jewellers-orb",
-      "div": 0.284
+      "div": 0.2899
     },
     {
       "name": "cryptic-key",
-      "div": 0.2107
-    },
-    {
-      "name": "greater-chaos-orb",
-      "div": 0.1832
+      "div": 0.2134
     },
     {
       "name": "perfect-orb-of-augmentation",
-      "div": 0.1819
+      "div": 0.1931
+    },
+    {
+      "name": "greater-chaos-orb",
+      "div": 0.1833
     },
     {
       "name": "vaal-armourers-infuser",
-      "div": 0.1457
+      "div": 0.1467
     },
     {
       "name": "Chaos Orb",
-      "div": 0.06304
+      "div": 0.06315
     },
     {
       "name": "perfect-regal-orb",
-      "div": 0.04885
+      "div": 0.04979
     },
     {
       "name": "perfect-orb-of-transmutation",
-      "div": 0.03756
+      "div": 0.03889
     },
     {
       "name": "chance",
-      "div": 0.02318
-    },
-    {
-      "name": "greater-exalted-orb",
-      "div": 0.01334
+      "div": 0.02421
     },
     {
       "name": "gcp",
-      "div": 0.01066
+      "div": 0.01082
     },
     {
       "name": "vaal",
-      "div": 0.0103
+      "div": 0.01052
+    },
+    {
+      "name": "greater-exalted-orb",
+      "div": 0.01027
     },
     {
       "name": "scrap",
-      "div": 0.005759
+      "div": 0.005971
     },
     {
       "name": "whetstone",
-      "div": 0.004893
+      "div": 0.005027
     },
     {
       "name": "alch",
-      "div": 0.00307
+      "div": 0.003192
     },
     {
       "name": "Exalted Orb",
-      "div": 0.002957
+      "div": 0.003001
     }
   ],
   "trend": [
-    {
-      "day": 103,
-      "ex": 246,
-      "label": "17/dez"
-    },
     {
       "day": 104,
       "ex": 281,
@@ -196,6 +191,11 @@
       "day": 116,
       "ex": 338,
       "label": "30/dez"
+    },
+    {
+      "day": 117,
+      "ex": 333,
+      "label": "31/dez"
     }
   ]
 }
